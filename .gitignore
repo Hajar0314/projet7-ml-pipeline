@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/staging/*
+!data/staging/.gitkeep
+reports/*
+!reports/.gitkeep
+logs/*
+!logs/.gitkeep
